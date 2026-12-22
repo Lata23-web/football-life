@@ -1,0 +1,26 @@
+<GenerateWidget type="artifact">
+<skills>system:artifact</skills>
+
+**Idea:** Ampliación del motor visual y narrativo del simulador de fútbol/liga, incorporando mensajes directos (rivales y compañeros), tifos hiper-específicos con diseño narrativo (como "GANANDO NUESTRA CONDENA"), partidos de visitante con barras visitantes/locales ajustadas, milagros de último minuto de menor probabilidad y animaciones contextuales dinámicas por equipo.
+**Visual type:** HTML5 Interactive Simulator / Interactive Narrative Canvas.
+**Data specification:**
+- **Data structure:** 
+  - `stadiums`: Nombres reales de estadios (ej. Estadio Municipal de Riazor, San Mamés, Ramón Sánchez-Pizjuán, El Sardinero, etc.).
+  - `directMessages`: Array de mensajes de compañeros (ánimo/presión) y rivales (trash-talk, rivalidad regional).
+  - `tifoTemplates`: Gráficos en Canvas dinámicos con temáticas reales (ej. "Ganando nuestra condena" con rejas y jugador, "El orgullo de la ría", "Bienvenidos al Infierno").
+  - `matchEvents`: Eventos con lógica de "Miracle Minute" (0.8% de probabilidad base, requiere combinación de moral y tensión alta).
+  - `awayFansSystem`: Proporción visual de grada visitante/local según contexto (Partido Normal de Visitante vs. Ascenso de Visitante).
+**Initial values:**
+- Estado de temporada con jornadas decisivas, derbis programados y partidos de visitante clave.
+**User controls:**
+- Selector de partido (Derbi Local, Partidazo Visitante por el Ascenso, Partido Ligero).
+- Botón "Jugar Minuto a Minuto" y "Ver Mensajes Directos (DM)".
+- Control interactivo de tifos y banderas de grada.
+**Interactivity:**
+- Mensajes interactivos de chat estilo móvil (DMs de compañeros y rivales antes/después del partido).
+- Renderizado de tifos canvas detallados (con ilustración del jugador tras las rejas para el Derbi).
+- Visualización dinámica de la grada visitante vs grada local según si te juegas el ascenso fuera.
+- Motor de simulación visual con animaciones por equipo y celebración de "Milagro en el 90+'".
+**Animation:**
+- Canvas render loops para banderas, bengalas, despliegue del tifo de rejas y tifos animados en la grada visitante/local.
+</GenerateWidget>
